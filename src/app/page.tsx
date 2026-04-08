@@ -12,7 +12,7 @@ export default function Home() {
           <div>
             <h1 className="text-xl font-bold text-white">PGN Claim</h1>
             <p className="text-xs text-gray-500">
-              Public Goods Network Fund Recovery
+              Provided as-is, without warranty of any kind
             </p>
           </div>
           <ConnectButton />
@@ -57,17 +57,29 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-gray-800 mt-24">
-        <div className="max-w-3xl mx-auto px-4 py-6 text-center text-xs text-gray-600">
-          Claims are processed on Ethereum Mainnet via the{" "}
-          <a
-            href="https://etherscan.io/address/0x0ca4c7a370e0155c77a33e78443a54d749e0bc21#code"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-gray-500 hover:text-gray-400 underline"
-          >
-            BalanceClaimer
-          </a>{" "}
-          contract.
+        <div className="max-w-3xl mx-auto px-4 py-6 text-center text-xs text-gray-600 space-y-1">
+          <p>
+            Claims are processed on Ethereum Mainnet via the{" "}
+            <a
+              href="https://etherscan.io/address/0x0ca4c7a370e0155c77a33e78443a54d749e0bc21#code"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400 underline"
+            >
+              BalanceClaimer
+            </a>{" "}
+            contract.
+          </p>
+          <p>
+            <a
+              href="https://github.com/owocki/pgnclaim"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-500 hover:text-gray-400 underline"
+            >
+              GitHub
+            </a>
+          </p>
         </div>
       </footer>
     </main>
